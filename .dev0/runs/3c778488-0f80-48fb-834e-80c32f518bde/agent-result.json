@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "commitMessage": "chore: configure monochromatic theme and cleanup template
+
+- Restrict tailwind palette to grayscale, black, and white
+- Update index.css with high-contrast typography scale and monochromatic variables
+- Clean up App.tsx and remove template examples",
+  "prTitle": "Configure Monochromatic Theme & Cleanup",
+  "prBody": "This PR sets up the foundational styling for MonoLearn Academy. It restricts the Tailwind CSS color palette to monochromatic tones (zinc, slate, black, white), configures global CSS variables for high-contrast accessibility, and cleans up the initial boilerplate template.",
+  "notes": "Used Tailwind CSS v4's hybrid configuration (tailwind.config.js + @theme in CSS). Grayscale is enforced at both the utility level and via CSS variables using OKLCH with 0 chroma."
+}

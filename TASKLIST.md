@@ -7,7 +7,7 @@ It is automatically updated by dev0 as tasks are completed.
 
 ## Phase 1
 
-- [ ] ⏳ **Configure Monochromatic Theme & Cleanup**
+- [x] ✅ **Configure Monochromatic Theme & Cleanup**
   Clean up the initial template. Configure `tailwind.config.js` to restrict the color palette to strictly grayscale (zinc/slate), black, and white. Remove any default primary colors that are not monochrome. Create a global CSS file that enforces a clean, high-contrast typography scale.
 
 - [ ] ⏳ **Setup React Router & App Shell**
